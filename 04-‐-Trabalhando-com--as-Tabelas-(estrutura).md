@@ -35,3 +35,14 @@
 # Problemas em fazer a tabela de produção
 
 * a tabelas com colunas do tipo data que não tem informação, devemos colocar null nelas
+
+![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/c0ac8de0-9bd4-4863-95d2-37cb11fe26ba)
+
+* "set" pro campo 
+
+* tem que fazer para todas as tabelas
+
+* char() --> quando você sabe quantos caracteres vão ter no caso de sigla de estado sempre serão 2 , logo vai ser char(2)
+
+
+
