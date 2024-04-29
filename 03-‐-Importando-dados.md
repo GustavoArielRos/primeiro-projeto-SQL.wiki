@@ -12,7 +12,7 @@
 ![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/b58f3255-c3d8-4a08-92e0-1df4cad92e7a)
 
 * depois vai em coluna e da reset nas colunas
-
+* FICA LIGADO NO TYPE DA COLUNA A GENTE TEM QUE ALTERAR AQUI SE NÃO DA RUIM( DATETIME,VAR, FLOAT E ETC)
 ![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/2f418b93-67f4-45e9-90a3-b0a441746f34)
 
 * seleciona tudo e coloca o máximo que é 300
