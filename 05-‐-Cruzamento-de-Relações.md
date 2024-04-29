@@ -72,4 +72,15 @@
 ![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/3bb1ee7d-f91f-464a-9940-17e6dd64fdff)
 
 
+# Join em múltiplas tabelas
+
+* eu tenho 3 tabelas e preciso e só vou pegar de duas, porém existe uma tabela que conecta as duas
+
+![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/8bfb30e4-8ade-4f94-b689-c11c5c9bc0eb)
+
+* vou usar 2 joins nesse caso, pois o film e category não estão conectados diretamente
+
+![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/de4b4d32-a0e4-4ba0-983c-0140d9dc0389)
+
+
 
