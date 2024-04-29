@@ -5,7 +5,21 @@
 
 # Revisão sobre os "joins"(revisar depois os outros joins)
 
+* Haverão alguns exemplos que são de outras projetos para explicar os joins
+
+## JOIN
+
+* JOIN --> unir tabelas a partir de uma coluna em comum
+* geralmente unir a primary key com uma foreign key
+
+![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/b4e5cdec-daec-4667-bfd5-956539a4c5b1)
+
+![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/443a59e9-08d4-4160-9c60-b6bf10d36cb6)
+
+## INNER JOIN
+
 * inner join --> o campo que eu vou utilizar como chave entre as tabelas tem que estar nas duas relações , ou seja , precisamo da coluna  nas duas tabelas para fazer essa ligação
+* ele basicamente só trás os dados que estão em ambas as tabelas, o dados em comum das duas tabelas
 
 ![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/03fc9c0e-c2f3-4898-893c-21a856a56061)
 
@@ -21,4 +35,41 @@
 * eu posso pegar quais colunas eu quiser
 
 ![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/3619a1e4-4339-4b00-ba36-62ad40f1c47b)
+
+## LEFT JOIN
+
+* ele trás todos os dados da tabela da esquerda porém os da direita não precisa ter
+
+![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/470b172b-1c24-48f1-8433-dae9dac4e44f)
+
+* nesse caso a tabela film é da esquerda e a tabela language é da direita
+* OU seja, pode haver registros onde a filme ,porém não há idioma("name" = NUll), MAS , não pode haver registros onde não tenha não tenha filme
+* o da esquerda não poder ser null em hipótese alguma
+
+## RIGHT JOIN
+
+* ele tras dados da tabela da direita porém os dados da tabela da esquerda não precisam ter
+
+![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/994c0d7d-fd91-441a-acfd-96630c8642a9)
+
+* cara resumindo pode haver registros de filme ("title" = null) , MAS, não pode haver registros com o idioma null
+* a tabela da esquerda pode ter dados null, mas a da direita não pode
+* um exemplo disso:
+
+![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/eb2a47ea-33e5-403f-991f-b7da8ca81abd)
+
+* e se eu tacar "left join" esses dados null nem vão aparecer na consulta porque não pode ter dados vazios desse lado
+
+# Resolvendo ambiguidade
+
+* as vezes as a gente vai unir informações só que da problema porque aquela coluna está nas duas tabelas e da problema 
+* o que devemos fazer é selecionar de qual tabela é essa coluna
+
+![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/2f8e917f-5db3-409f-af60-a68807df5241)
+
+* o store_id está nos dois
+
+![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/3bb1ee7d-f91f-464a-9940-17e6dd64fdff)
+
+
 
