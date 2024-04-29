@@ -18,6 +18,9 @@
 
 ## INNER JOIN
 
+![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/efaf6965-1eeb-43d1-989b-c39da2cd9e4d)
+
+
 * inner join --> o campo que eu vou utilizar como chave entre as tabelas tem que estar nas duas relações , ou seja , precisamo da coluna  nas duas tabelas para fazer essa ligação
 * ele basicamente só trás os dados que estão em ambas as tabelas, o dados em comum das duas tabelas
 
@@ -38,6 +41,8 @@
 
 ## LEFT JOIN
 
+![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/44741ae1-20ad-402e-aec3-17826611d004)
+
 * ele trás todos os dados da tabela da esquerda porém os da direita não precisa ter
 
 ![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/470b172b-1c24-48f1-8433-dae9dac4e44f)
@@ -47,6 +52,9 @@
 * o da esquerda não poder ser null em hipótese alguma
 
 ## RIGHT JOIN
+
+![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/f0c5bc0e-0e19-4386-8360-2a83cd6935b9)
+
 
 * ele tras dados da tabela da direita porém os dados da tabela da esquerda não precisam ter
 
@@ -59,6 +67,16 @@
 ![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/eb2a47ea-33e5-403f-991f-b7da8ca81abd)
 
 * e se eu tacar "left join" esses dados null nem vão aparecer na consulta porque não pode ter dados vazios desse lado
+
+## FULL OUTER JOIN
+
+![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/3fba1593-a53c-422e-83f5-c4e324459d5d)
+
+* Retornar todos os registro das relações mesmo se o lado direito ou esquerdo tiver null 
+
+![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/1eff5508-8b76-4eed-bb62-47982d5e5839)
+
+
 
 # Resolvendo ambiguidade
 
@@ -81,6 +99,37 @@
 * vou usar 2 joins nesse caso, pois o film e category não estão conectados diretamente
 
 ![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/de4b4d32-a0e4-4ba0-983c-0140d9dc0389)
+
+# Abreviando nomes
+
+* use o "AS"
+
+![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/05e14eb0-9a25-40e9-b370-a1d8476ee5d2)
+
+# USING
+
+* ao inves de usar o on, podemos usar o USING
+
+![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/aa02e2bd-4f3d-485c-80e9-396ad361e5ec)
+
+# LIKE
+
+* é uma forma de você consegui uma string específica da tabela
+
+* ao invés de usar o "=" , voce usa o "LIKE"
+
+![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/9c1386c7-f75e-4059-81cb-19aaa3ea0561)
+
+# GROUP BY
+
+* nesse caso vamos usar o group by para unir as quantidades 
+* perceba que eu nomeia a coluna quantidade a partir do count do name
+![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/df7669e5-6f10-4a6c-8608-95e4ba34d8eb)
+
+* exemplo( quero saber a quantidade de cidades por país)
+
+![image](https://github.com/GustavoArielRos/primeiro-projeto-SQL/assets/101509337/69d30cb1-d316-49df-a696-61cc2d0f2137)
+
 
 
 
