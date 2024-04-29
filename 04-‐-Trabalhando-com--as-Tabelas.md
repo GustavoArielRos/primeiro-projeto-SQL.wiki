@@ -31,3 +31,7 @@
 * agora a relação criada está com os dados da outra relação
 
 * vou fazer isso para todas as tabelas
+
+# Problemas em fazer a tabela de produção
+
+* a tabelas com colunas do tipo data que não tem informação, devemos colocar null nelas
